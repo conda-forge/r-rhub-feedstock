@@ -3,7 +3,7 @@
 
 package:
   name: r-rhub
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3854b130b1d6a45f39afc158033fecf478d2ab94ba70775935fdfee35f488239
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
